@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.active {
+    @apply font-bold text-white underline underline-offset-8 decoration-2;
+}
+
+
+
+@media (hover:hover) {
+
+    .menu li>*:not(ul, .menu-title, details, .btn):active,
+    .menu li>*:not(ul, .menu-title, details, .btn).active {
+        background-color: transparent;
+
+    }
+}
+
+.slick-arrow {
+    display: none !important;
+}
+
+.CardCarousel {
+    width: 93% !important;
+}
+
+@media (hover: hover) {
+    @supports (color: #00204a) {
+
+        .btn:is(input[type="checkbox"]:checked):hover,
+        .btn:is(input[type="radio"]:checked):hover {
+            background-color: #00204a !important;
+            border-color: #00204a !important;
+        }
+    }
+}
+
+.btn:is(input[type="checkbox"]:checked),
+.btn:is(input[type="radio"]:checked) {
+    --tw-border-opacity: 1;
+    border-color: #00204a;
+    --tw-bg-opacity: 1;
+    background-color: #00204a;
+    --tw-text-opacity: 1;
+    color: white;
+}
